@@ -145,7 +145,7 @@ https://play.elemental.tv/v1/playlists/773f5a14761973ec1d506643/t.f29e5ef49c11eb
 #EXTINF:-1 tvg-id="EuronewsBulgaria.bg@SD" tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="Новинарски",Euronews Bulgaria
 http://213.91.179.28:8000/play/a05e
 #EXTINF:-1 tvg-id="NovaNews.bg@SD" tvg-logo="https://i.imgur.com/s6IryS3.png" group-title="Новинарски",Nova News
-http://213.91.179.28:8000/play/a063
+https://e112-ts.cdn.bg/ntv/fls/NNHD.stream/at=O0M9ODcuMjQzLjgyLjE0MjtFPTE3OTc5NDk1NjE7QT0xO0s9MztQPTAxMTEwO1M9ZWMxMDRmNjhmMjBmY2JkNzNjOWY1OTEzOGQzY2Y2MWQwOGZiNzBhNw==/chunklist.m3u8
 #EXTINF:-1 tvg-id="78TV.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Seven-Eight-TV.png/960px-Seven-Eight-TV.png" group-title="Други",7/8 TV
 http://213.91.179.28:8000/play/a0cn
 #EXTINF:-1 tvg-id="100AutoMotoTV.bg@SD" tvg-logo="https://i.imgur.com/SZtJfOG.png" group-title="Други",100% Auto Moto TV
