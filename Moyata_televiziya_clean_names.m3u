@@ -5,7 +5,7 @@ https://play.elemental.tv/v1/playlists/573f5a14761973ec1d502507/t.f29e5ef49c11eb
 #EXTINF:-1 tvg-id="BNT2.bg@SD" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="Основни",BNT 2
 https://play.elemental.tv/v1/playlists/773f5a14761973ec1d506705/t.f29e5ef49c11eb18a59b011b582dc60cbec1495526/3.m3u8?begin=1797922800
 #EXTINF:-1 tvg-id="BNT3.bg@SD" tvg-logo="https://i.imgur.com/pPpSJ4u.png" group-title="Основни",BNT 3
-https://shift03.isp.bg/BNT3_HD/index.m3u8
+https://cdn3.glebul.com/hls/bnt-3-hd/index.m3u8?e=1797937523&hash=jzjFAuifWK4x9YAPGn3_mg
 #EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-logo="https://i.imgur.com/Lw8b3yu.png" group-title="Основни",BNT 4
 https://play.elemental.tv/v1/playlists/773f5a14761973ec1d506686/t.f29e5ef49c11eb18a59b011b582dc60cbec1495526/1.m3u8?begin=1797924000
 #EXTINF:-1 tvg-id="bTV.bg@SD" tvg-logo="https://i.imgur.com/l47z7gw.png" group-title="Основни",bTV
@@ -39,7 +39,7 @@ http://213.91.179.28:8000/play/a0ar
 #EXTINF:-1 tvg-id="MaxSport4.bg@SD" tvg-logo="https://i.imgur.com/7IxXX6f.png" group-title="Спортни",Max Sport 4
 http://213.91.179.28:8000/play/a05n
 #EXTINF:-1 tvg-id="RING.bg@SD" group-title="Спортни",RING
-http://213.91.179.28:8000/play/a06e
+https://cdn4.glebul.com/hls/ring-bg-hd/index.m3u8?e=1797937439&hash=GhDzhrYVuWG-9ja70SNxlg
 #EXTINF:-1 tvg-id="AMCEurope.uk@Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Филмови",AMC
 http://212.70.131.37:8000/play/a05k
 #EXTINF:-1 tvg-id="AXNBlack.us@Bulgary" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="Филмови",AXN Black
@@ -47,13 +47,13 @@ http://85.14.32.26:8800/udp/239.100.10.17:5000
 #EXTINF:-1 tvg-id="AXNCEE.es@Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Филмови",AXN
 http://85.11.144.9:4222/AXN
 #EXTINF:-1 tvg-id="bTVAction.bg@SD" tvg-logo="https://i.imgur.com/hGUXHuT.png" group-title="Филмови",bTV Action
-http://213.91.179.28:8000/play/a04n
+https://cdn4.glebul.com/hls/btv-action-hd/index.m3u8?e=1797937207&hash=Lh1HEqPKjfij1XcYtgmQog
 #EXTINF:-1 tvg-id="bTVCinema.bg@SD" tvg-logo="https://i.imgur.com/uV81rS4.png" group-title="Филмови",bTV Cinema
-http://213.91.179.28:8000/play/a04i
+https://cdn3.glebul.com/hls/btv-cinema-hd/index.m3u8?e=1797937281&hash=FZY6duswEzLe0DkA4BUvtw
 #EXTINF:-1 tvg-id="bTVComedy.bg@SD" tvg-logo="https://i.imgur.com/1c6A5dO.png" group-title="Филмови",bTV Comedy
-http://213.91.179.28:8000/play/a04k
-#EXTINF:-1 tvg-id="bTVLady.bg@SD" tvg-logo="https://i.imgur.com/rXBPJ1e.png" group-title="Филмови",bTV Lady
-http://213.91.179.28:8000/play/a05i
+https://cdn5.glebul.com/hls/btv-comedy-hd/index.m3u8?e=1797935988&hash=ApOrf4SuSd1ooi57RT_O5w
+#EXTINF:-1 tvg-id="bTVLady.bg@SD" tvg-logo="https://i.imgur.com/rXBPJ1e.png" group-title="Филмови",BTV Story
+https://cdn4.glebul.com/hls/btv-story-hd/index.m3u8?e=1797937349&hash=a-zk9apjMblul6KvQK2lTQ
 #EXTINF:-1 tvg-id="cinebox.bg@SD" group-title="Филмови",cine.box
 http://212.70.131.37:8000/play/a08b
 #EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Филмови",Cinemax 2
@@ -91,7 +91,7 @@ http://213.91.179.28:8000/play/a0c1
 #EXTINF:-1 tvg-id="ID.bg@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003" group-title="Документални",ID
 http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="NationalGeographic.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Документални",National Geographic
-http://213.91.179.28:8000/play/a0ct
+https://cdn4.glebul.com/hls/nat-geo-hd/index.m3u8?e=1797935888&hash=cSIkPq46zKpQMA5tNvy7TA
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Документални",National Geographic Wild
 http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="ViasatExplore.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="Документални",Viasat Explore
@@ -122,6 +122,8 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="FenFolkTV.bg" group-title="Музикални",FenFolkTV
 https://play.elemental.tv/v1/playlists/773f5a14761973ec1d506714/t.f29e5ef49c11eb18a59b011b582dc60cbec1495526/1.m3u8?begin=1797924600
+#EXTINF:-1 tvg-id="PlanetaTV.bg" group-title="Музикални",PlanetaTV
+https://cdn4.glebul.com/hls/planeta-hd/index.m3u8?e=1797936064&hash=59Kw0UNQolgKGF-fc7bYng
 #EXTINF:-1 tvg-id="PlanetaFolkTV.bg" group-title="Музикални",PlanetaFolkTV
 https://play.elemental.tv/v1/playlists/573f5a14761973ec1d502515/t.f29e5ef49c11eb18a59b011b582dc60cbec1495526/1.m3u8?begin=1797925200
 #EXTINF:-1 tvg-id="BGMusicChannel.bg" group-title="Музикални",BG Music Channel
@@ -163,7 +165,7 @@ https://cdn2.invivo.bg/codehealth_test/index.m3u8
 #EXTINF:-1 tvg-id="DiemaFamily.bg@SD" tvg-logo="https://i.imgur.com/SgNVY4d.png" group-title="Други",Diema Family
 http://213.91.179.28:8000/play/a047
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Други",Discovery Channel
-http://213.91.179.28:8000/play/a044
+https://cdn3.glebul.com/hls/discovery-channel-hd/index.m3u8?e=1797935780&hash=G53-rP7e2OT0d25GxFYVHA
 #EXTINF:-1 tvg-id="HopeChannelBulgaria.bg@SD" tvg-logo="https://i.imgur.com/bxzeEML.png" group-title="Други",Hope Channel Bulgaria
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LightChannel.bg@SD" tvg-logo="https://i.imgur.com/S3Fbf8T.png" group-title="Други",Light Channel
